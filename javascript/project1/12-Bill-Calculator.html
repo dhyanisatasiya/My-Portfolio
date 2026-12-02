@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <h1>OutPut</h1>
+    <script>
+
+        let units = 100;
+        let bill = 0;
+
+        if (units <= 100) {
+            bill = units * 1.5;
+        }
+        else if (units <= 200) {
+            bill = (100 * 1.5) + (units - 100) * 2.5;
+        }
+        else if (units <= 300) {
+            bill = (100 * 1.5) + (100 * 2.5) + (units - 200) * 4;
+        }
+        else {
+            bill = (100 * 1.5) + (100 * 2.5) + (100 * 4) + (units - 300) * 6;
+        }
+
+        document.write("Total Units:", units + "<br>");
+        document.write("Electricity Bill: Rs.", bill);
+
+    </script>
+    <h1>CODE</h1>
+    <pre>let units =100;
+let bill = 0;
+
+if (units <= 100) {
+    bill = units * 1.5;
+}
+else if (units <= 200) {
+    bill = (100 * 1.5) + (units - 100) * 2.5;
+}
+else if (units <= 300) {
+    bill = (100 * 1.5) + (100 * 2.5) + (units - 200) * 4;
+}
+else {
+    bill = (100 * 1.5) + (100 * 2.5) + (100 * 4) + (units - 300) * 6;
+}
+
+document.write("Total Units:", units+"<br>");
+document.write("Electricity Bill: Rs.", bill);
+</pre>
+</body>
+
+</html>
