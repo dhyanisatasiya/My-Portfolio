@@ -44,6 +44,18 @@ button {
     border-radius: 30px;
     cursor: pointer;
 }
+@media (max-width:1024px) {
+     .card {
+        width: 50%;
+        height: 50vh;
+    }
+
+    .card img {
+        width: 40%;
+        height: 180px;
+        gap:20px;
+    }
+}
 
 @media (max-width:768px) {
      .card {
